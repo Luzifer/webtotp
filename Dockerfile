@@ -14,7 +14,7 @@ EOF
 
 FROM node:26.15.0-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS nodebuild
 
-COPY --from=ghcr.io/luzifer-docker/pnpm:v11.29.0@sha256:d7719dc796241f09f9f505eedd5b82ceed0fb0c24db3c0b211478985820c8a4d / /
+COPY --from=ghcr.io/luzifer-docker/pnpm:v11.29.1@sha256:df7fa4d7df07612cc0df52516a1afd5c5ddb77c92e92fa2d74c15c5b79459865 / /
 
 COPY . /src
 WORKDIR /src
