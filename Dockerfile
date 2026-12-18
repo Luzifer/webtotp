@@ -12,7 +12,7 @@ RUN <<-EOF
 EOF
 
 
-FROM node:26.15.0-alpine@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS nodebuild
+FROM node:26.15.1-alpine@sha256:5f34ae846dc28d3666d2929d94301a3cf79ca946c36f467525ee869dfb171e33 AS nodebuild
 
 COPY --from=ghcr.io/luzifer-docker/pnpm:v11.29.1@sha256:df7fa4d7df07612cc0df52516a1afd5c5ddb77c92e92fa2d74c15c5b79459865 / /
 
